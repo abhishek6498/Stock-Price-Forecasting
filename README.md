@@ -20,3 +20,6 @@ This project applies deep learning techniques to predict stock prices for 65 com
 - **Scoring**: Combined metrics into a single score:  
   `score = annualized_return - annualized_volatility + sharpe_ratio`
 - **Portfolio Selection**: Top 10 symbols selected using the custom score.
+
+## Data:
+https://drive.google.com/file/d/1mssybH4Bo34UPPClWSo8-HOXF8qTREGT/view?usp=sharing
